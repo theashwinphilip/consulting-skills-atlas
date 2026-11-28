@@ -24,6 +24,8 @@ Then open `http://localhost:8000`.
 
 ## Publish as a GitHub Pages website
 
+**Important:** upload the contents of this folder, not the ZIP itself. `index.html` must be directly in the repository root alongside `downloads/`. This revision embeds its content directly in `index.html`, so it does not need runtime JSON fetches or a CDN to display the library.
+
 1. Create a new GitHub repository (for example, `consulting-skills-atlas`).
 2. Upload the **contents** of this folder to the repository root (so `index.html` is at the root).
 3. Open **Settings → Pages**.
